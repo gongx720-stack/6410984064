@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+
+<html class="light" lang="zh-Hant"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@500;600;700&amp;family=Work+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "secondary-container": "#e7e2d9",
+                        "on-primary-fixed": "#1b1c1c",
+                        "surface-container-high": "#ece8df",
+                        "surface-container": "#f2ede4",
+                        "primary-fixed": "#e4e2e1",
+                        "on-secondary-container": "#67645d",
+                        "outline": "#747878",
+                        "on-primary-container": "#959494",
+                        "inverse-surface": "#32302a",
+                        "outline-variant": "#c4c7c7",
+                        "surface-bright": "#fef9f0",
+                        "tertiary-container": "#4d2000",
+                        "surface-tint": "#5f5e5e",
+                        "inverse-primary": "#c8c6c6",
+                        "secondary-fixed-dim": "#cbc6bd",
+                        "tertiary": "#2d1000",
+                        "on-error": "#ffffff",
+                        "secondary": "#615e57",
+                        "error": "#ba1a1a",
+                        "on-background": "#1d1c16",
+                        "tertiary-fixed-dim": "#ffb68c",
+                        "primary-fixed-dim": "#c8c6c6",
+                        "on-tertiary-container": "#d47f49",
+                        "surface-variant": "#e7e2d9",
+                        "surface-dim": "#ded9d1",
+                        "secondary-fixed": "#e7e2d9",
+                        "on-secondary-fixed-variant": "#494640",
+                        "on-primary-fixed-variant": "#474747",
+                        "surface-container-low": "#f8f3ea",
+                        "on-surface": "#1d1c16",
+                        "tertiary-fixed": "#ffdbc9",
+                        "background": "#fef9f0",
+                        "primary": "#181919",
+                        "on-tertiary": "#ffffff",
+                        "on-surface-variant": "#444748",
+                        "surface-container-lowest": "#ffffff",
+                        "on-tertiary-fixed-variant": "#753401",
+                        "on-error-container": "#93000a",
+                        "on-tertiary-fixed": "#321200",
+                        "inverse-on-surface": "#f5f0e7",
+                        "on-primary": "#ffffff",
+                        "surface-container-highest": "#e7e2d9",
+                        "surface": "#fef9f0",
+                        "on-secondary-fixed": "#1d1b16",
+                        "on-secondary": "#ffffff",
+                        "primary-container": "#2d2d2d",
+                        "error-container": "#ffdad6"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "gutter": "24px",
+                        "section-padding": "80px",
+                        "margin-mobile": "16px",
+                        "unit": "8px",
+                        "container-max": "1200px"
+                    },
+                    "fontFamily": {
+                        "headline-lg": ["Noto Serif"],
+                        "label-caps": ["Work Sans"],
+                        "body-lg": ["Work Sans"],
+                        "body-md": ["Work Sans"],
+                        "headline-md": ["Noto Serif"],
+                        "display-lg": ["Noto Serif"]
+                    },
+                    "fontSize": {
+                        "headline-lg": ["32px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                        "label-caps": ["12px", {"lineHeight": "1.0", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                        "headline-md": ["24px", {"lineHeight": "1.3", "fontWeight": "500"}],
+                        "display-lg": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .dotted-leader {
+            border-bottom: 1px dotted #747878;
+            flex-grow: 1;
+            margin: 0 8px;
+            height: 14px;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface selection:bg-secondary-container">
+<!-- TopAppBar -->
+<header class="bg-[#F9F7F2] dark:bg-[#1A1A1A] border-b border-[#2D2D2D]/10 dark:border-[#EAE7E0]/10 fixed top-0 w-full z-50">
+<div class="max-w-[1200px] mx-auto px-8 py-6 flex justify-between items-center w-full">
+<a class="text-2xl font-serif font-bold text-[#2D2D2D] dark:text-[#EAE7E0]" href="#">藝食餐館</a>
+<nav class="hidden md:flex space-x-8 font-serif text-base tracking-wide">
+<a class="text-[#2D2D2D]/60 dark:text-[#EAE7E0]/60 hover:text-[#2D2D2D] dark:hover:text-[#EAE7E0] transition-all duration-300" href="#">首頁</a>
+<a class="text-[#2D2D2D]/60 dark:text-[#EAE7E0]/60 hover:text-[#2D2D2D] dark:hover:text-[#EAE7E0] transition-all duration-300" href="#">精選菜單</a>
+<a class="text-[#2D2D2D] dark:text-[#EAE7E0] border-b border-[#2D2D2D] dark:border-[#EAE7E0] pb-1 font-bold" href="#">關於我們</a>
+<a class="text-[#2D2D2D]/60 dark:text-[#EAE7E0]/60 hover:text-[#2D2D2D] dark:hover:text-[#EAE7E0] transition-all duration-300" href="#">聯絡資訊</a>
+</nav>
+<button class="bg-primary text-on-primary px-6 py-2 font-label-caps text-label-caps hover:opacity-80 transition-all duration-300 active:scale-95">
+                立即訂位
+            </button>
+</div>
+</header>
+<main class="pt-[100px]">
+<!-- Hero Section & About Us -->
+<section class="max-w-[1200px] mx-auto px-8 py-section-padding">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+<div class="space-y-8">
+<span class="font-label-caps text-label-caps text-secondary uppercase tracking-widest">About Our Essence</span>
+<h1 class="font-display-lg text-display-lg text-primary">藝食之境：純粹與感官的交織</h1>
+<p class="font-body-lg text-body-lg text-secondary leading-relaxed">
+                        「藝食餐館」不僅是一間餐廳，更是一個將食材原味與藝術美學深度結合的空間。我們堅信每一道料理都是一場敘事，從嚴選的產地直送食材到精準的烹調工法，我們致力於在靜謐的高端氛圍中，為每位饕客打造一段讓時間停駐的感官旅程。
+                    </p>
+<p class="font-body-md text-body-md text-secondary/80">
+                        在這裡，您可以感受到匠心獨具的職人精神，從視覺的器皿挑選到味覺的層次鋪陳，無不體現我們對「好客之道」的深刻詮釋。
+                    </p>
+</div>
+<div class="relative group">
+<div class="absolute -inset-4 border border-outline-variant/30 -z-10 group-hover:scale-[1.02] transition-transform duration-500"></div>
+<img alt="Bistro Interior" class="w-full aspect-[4/5] object-cover shadow-sm transition-opacity duration-700" data-alt="Luxurious minimalist bistro interior with soft warm ambient lighting, natural wood textures, and elegant linen-draped tables in a quiet sophisticated atmosphere" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDeRhHoxDs_xhBX_lCc94yvGOty0u2490N3TrnZQgpxiXSooNlzge3Z-Y6rShMJquhl0xecRv-qStRcTZOT3xZay4eSBj_T27vfez4nZLUxr5fjEuT9YX9bLKqXGimeJ_o_hbHaDJuAG-UTH4UiJOyJLPV9ATwpVx9yRRiWzjHX3jp3ZeYN2fJKPJW9_PtTCp7YVHdkQ0dZOm3a8Sq-khnqKRBhluP0mCs5mqdrOjYh3KBnH5YJ-otjTeEpm53WnTgpY8wVJ8ooXw"/>
+</div>
+</div>
+</section>
+<!-- Contact Information Grid -->
+<section class="bg-surface-container-low py-section-padding">
+<div class="max-w-[1200px] mx-auto px-8">
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+<!-- Contact Card 1 -->
+<div class="p-8 border border-outline-variant/20 bg-background/50 backdrop-blur-sm">
+<div class="mb-6">
+<span class="material-symbols-outlined text-primary text-3xl">location_on</span>
+</div>
+<h3 class="font-headline-md text-headline-md mb-4">造訪地點</h3>
+<p class="font-body-md text-body-md text-secondary">台北市信義區松仁路100號</p>
+<p class="mt-4 font-label-caps text-label-caps text-secondary/60">TAIPEI, XINYI DISTRICT</p>
+</div>
+<!-- Contact Card 2 -->
+<div class="p-8 border border-outline-variant/20 bg-background/50 backdrop-blur-sm">
+<div class="mb-6">
+<span class="material-symbols-outlined text-primary text-3xl">call</span>
+</div>
+<h3 class="font-headline-md text-headline-md mb-4">預約電話</h3>
+<p class="font-body-md text-body-md text-secondary">02-2345-6789</p>
+<p class="mt-4 font-label-caps text-label-caps text-secondary/60">TUE - SUN, 11:30 - 22:00</p>
+</div>
+<!-- Contact Card 3 -->
+<div class="p-8 border border-outline-variant/20 bg-background/50 backdrop-blur-sm">
+<div class="mb-6">
+<span class="material-symbols-outlined text-primary text-3xl">mail</span>
+</div>
+<h3 class="font-headline-md text-headline-md mb-4">電子郵件</h3>
+<p class="font-body-md text-body-md text-secondary">contact@bistro-artisan.tw</p>
+<p class="mt-4 font-label-caps text-label-caps text-secondary/60">GENERAL INQUIRIES</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Map Placeholder -->
+<section class="max-w-[1200px] mx-auto px-8 py-section-padding">
+<div class="w-full h-[500px] relative overflow-hidden bg-surface-container-highest flex items-center justify-center border border-outline-variant/20 group"><iframe allowfullscreen="" class="w-full h-full border-0 grayscale hover:grayscale-0 transition-all duration-700" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3614.902263155745!2d121.5654!3d25.0336!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3442abb60105307b%3A0x6796395e5b3ad85!2zMTEw5Y-w5YyX5biC5L-h576p5Y2A5p2-5LuB6LevMTAw6Jmf!5e0!3m2!1szh-TW!2stw!4v1715600000000!5m2!1szh-TW!2stw"></iframe></div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-[#F9F7F2] dark:bg-[#1A1A1A] border-t border-[#2D2D2D]/10 dark:border-[#EAE7E0]/10">
+<div class="max-w-[1200px] mx-auto px-8 py-16 grid grid-cols-1 md:grid-cols-2 gap-8 items-start">
+<div class="space-y-6">
+<div class="text-xl font-serif text-[#2D2D2D] dark:text-[#EAE7E0]">藝食餐館</div>
+<div class="font-serif text-sm tracking-tight leading-relaxed text-[#2D2D2D]/70 dark:text-[#EAE7E0]/70">
+                    © 2024 藝食餐館. 版權所有.
+                </div>
+</div>
+<div class="grid grid-cols-1 gap-4 font-serif text-sm tracking-tight leading-relaxed">
+<a class="text-[#2D2D2D]/70 dark:text-[#EAE7E0]/70 hover:text-[#2D2D2D] dark:hover:text-[#EAE7E0] underline underline-offset-4" href="#">台北市信義區松仁路100號</a>
+<a class="text-[#2D2D2D]/70 dark:text-[#EAE7E0]/70 hover:text-[#2D2D2D] dark:hover:text-[#EAE7E0] underline underline-offset-4" href="tel:02-2345-6789">02-2345-6789</a>
+<a class="text-[#2D2D2D]/70 dark:text-[#EAE7E0]/70 hover:text-[#2D2D2D] dark:hover:text-[#EAE7E0] underline underline-offset-4" href="mailto:contact@bistro-artisan.tw">contact@bistro-artisan.tw</a>
+<div class="text-[#2D2D2D]/70 dark:text-[#EAE7E0]/70">營業時間：週二至週日 11:30 - 22:00</div>
+</div>
+</div>
+</footer>
+</body></html>

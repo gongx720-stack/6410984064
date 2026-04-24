@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+
+<html lang="zh-Hant"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@500;600;700&amp;family=Work+Sans:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "secondary-container": "#e7e2d9",
+                    "on-primary-fixed": "#1b1c1c",
+                    "surface-container-high": "#ece8df",
+                    "surface-container": "#f2ede4",
+                    "primary-fixed": "#e4e2e1",
+                    "on-secondary-container": "#67645d",
+                    "outline": "#747878",
+                    "on-primary-container": "#959494",
+                    "inverse-surface": "#32302a",
+                    "outline-variant": "#c4c7c7",
+                    "surface-bright": "#fef9f0",
+                    "tertiary-container": "#4d2000",
+                    "surface-tint": "#5f5e5e",
+                    "inverse-primary": "#c8c6c6",
+                    "secondary-fixed-dim": "#cbc6bd",
+                    "tertiary": "#2d1000",
+                    "on-error": "#ffffff",
+                    "secondary": "#615e57",
+                    "error": "#ba1a1a",
+                    "on-background": "#1d1c16",
+                    "tertiary-fixed-dim": "#ffb68c",
+                    "primary-fixed-dim": "#c8c6c6",
+                    "on-tertiary-container": "#d47f49",
+                    "surface-variant": "#e7e2d9",
+                    "surface-dim": "#ded9d1",
+                    "secondary-fixed": "#e7e2d9",
+                    "on-secondary-fixed-variant": "#494640",
+                    "on-primary-fixed-variant": "#474747",
+                    "surface-container-low": "#f8f3ea",
+                    "on-surface": "#1d1c16",
+                    "tertiary-fixed": "#ffdbc9",
+                    "background": "#fef9f0",
+                    "primary": "#181919",
+                    "on-tertiary": "#ffffff",
+                    "on-surface-variant": "#444748",
+                    "surface-container-lowest": "#ffffff",
+                    "on-tertiary-fixed-variant": "#753401",
+                    "on-error-container": "#93000a",
+                    "on-tertiary-fixed": "#321200",
+                    "inverse-on-surface": "#f5f0e7",
+                    "on-primary": "#ffffff",
+                    "surface-container-highest": "#e7e2d9",
+                    "surface": "#fef9f0",
+                    "on-secondary-fixed": "#1d1b16",
+                    "on-secondary": "#ffffff",
+                    "primary-container": "#2d2d2d",
+                    "error-container": "#ffdad6"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "gutter": "24px",
+                    "section-padding": "80px",
+                    "margin-mobile": "16px",
+                    "unit": "8px",
+                    "container-max": "1200px"
+            },
+            "fontFamily": {
+                    "headline-lg": ["Noto Serif"],
+                    "label-caps": ["Work Sans"],
+                    "body-lg": ["Work Sans"],
+                    "body-md": ["Work Sans"],
+                    "headline-md": ["Noto Serif"],
+                    "display-lg": ["Noto Serif"]
+            },
+            "fontSize": {
+                    "headline-lg": ["32px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                    "label-caps": ["12px", {"lineHeight": "1.0", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                    "headline-md": ["24px", {"lineHeight": "1.3", "fontWeight": "500"}],
+                    "display-lg": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .dotted-leader {
+            flex-grow: 1;
+            border-bottom: 1px dotted #2D2D2D;
+            margin: 0 12px 6px 12px;
+            opacity: 0.3;
+        }
+    </style>
+</head>
+<body class="bg-background text-primary font-body-md selection:bg-tertiary-fixed selection:text-on-tertiary-fixed">
+<header class="bg-[#F9F7F2] dark:bg-[#1A1A1A] border-b border-[#2D2D2D]/10 dark:border-[#EAE7E0]/10 sticky top-0 z-50">
+<div class="max-w-[1200px] mx-auto px-8 py-6 flex justify-between items-center w-full">
+<a class="text-2xl font-serif font-bold text-[#2D2D2D] dark:text-[#EAE7E0]" href="#">藝食餐館</a>
+<nav class="hidden md:flex gap-8 items-center font-serif text-base tracking-wide">
+<a class="text-[#2D2D2D]/60 dark:text-[#EAE7E0]/60 hover:text-[#2D2D2D] dark:hover:text-[#EAE7E0] hover:opacity-80 transition-all duration-300" href="#">首頁</a>
+<a class="text-[#2D2D2D] dark:text-[#EAE7E0] border-b border-[#2D2D2D] dark:border-[#EAE7E0] pb-1 font-bold hover:opacity-80 transition-all duration-300" href="#">精選菜單</a>
+<a class="text-[#2D2D2D]/60 dark:text-[#EAE7E0]/60 hover:text-[#2D2D2D] dark:hover:text-[#EAE7E0] hover:opacity-80 transition-all duration-300" href="#">關於我們</a>
+<a class="text-[#2D2D2D]/60 dark:text-[#EAE7E0]/60 hover:text-[#2D2D2D] dark:hover:text-[#EAE7E0] hover:opacity-80 transition-all duration-300" href="#">聯絡資訊</a>
+</nav>
+<button class="bg-primary-container text-on-primary px-6 py-2 font-label-caps text-label-caps active:scale-95 transition-transform hover:opacity-90">
+                立即訂位
+            </button>
+</div>
+</header>
+<main class="max-w-[1200px] mx-auto px-8 py-section-padding">
+<section class="mb-16 text-center">
+<span class="font-label-caps text-label-caps text-on-tertiary-fixed-variant block mb-4">SEASONAL COLLECTION</span>
+<h1 class="font-display-lg text-display-lg mb-6">精選菜單</h1>
+<div class="w-12 h-px bg-primary mx-auto mb-6"></div>
+<p class="max-w-2xl mx-auto font-body-lg text-body-lg text-secondary">
+                我們選用當季最新鮮的在地食材，結合傳統技法與現代美學，為您呈獻一場關於土地與味蕾的對話。
+            </p>
+</section>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-y-24 gap-x-12">
+<article class="md:col-span-7 flex flex-col gap-6">
+<div class="overflow-hidden aspect-[4/3] bg-surface-container">
+<img alt="Seared Scallops" class="w-full h-full object-cover hover:scale-105 transition-transform duration-700" data-alt="fine dining plate of pan-seared scallops with cauliflower purée, herb oil, and microgreens, artistic plating on dark ceramic" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB_Uo6fttaaPXWJ60LH6_Boxc-YdF0uYSMrYyvAefYvQjJwpYjnCVfFE2ED6vo3sR1OO-j1N_hXJL9Nc-Du1WeDTjqOfk6ajq4Ju6CuzYWsv1u8n_s9us2ICxWCh0LPDjuTDjl59yY6WOVEO5W5tGhNOYGHc7QFDRzQHvwXEyiSM_juzq2QoRCcyf6otQpCiqfeUyJsLYhsMQQ0o7RIprV5DY1Tl23yvjGElw5IwSlMV0Rrei0beP1R82ovdI2vCjQsBGkmq6cbQA"/>
+</div>
+<div class="flex flex-col gap-2">
+<div class="flex items-baseline">
+<h2 class="font-headline-lg text-headline-lg">香煎北海道干貝</h2>
+<span class="dotted-leader"></span>
+<span class="font-headline-md text-headline-md">NT$ 680</span>
+</div>
+<div class="flex gap-2 mb-2">
+<span class="bg-tertiary-fixed text-on-tertiary-fixed-variant px-2 py-0.5 font-label-caps text-[10px]">SEARED</span>
+<span class="bg-secondary-container text-on-secondary-container px-2 py-0.5 font-label-caps text-[10px]">SEASONAL</span>
+</div>
+<p class="font-body-md text-body-md text-secondary leading-relaxed max-w-lg">
+                        選用生食級北海道大干貝，兩面煎至金黃酥脆，內裡保持鮮甜柔嫩。搭配細緻的白花椰泥與自製羅勒油，勾勒出海洋的極致鮮味。
+                    </p>
+</div>
+</article>
+<article class="md:col-span-5 flex flex-col gap-6 self-end">
+<div class="overflow-hidden aspect-square bg-surface-container">
+<img alt="Truffle Risotto" class="w-full h-full object-cover hover:scale-105 transition-transform duration-700" data-alt="creamy black truffle risotto in a shallow white bowl topped with shaved truffles and fresh herbs, soft moody restaurant lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC2kfx-kpksaQrQELRBQa9F8mV-NS2BoFgHXeCoP2KzbNtMH2xsZ1UTx_iGUjy5hzCavOaJSDjpwSPKJN0l4OSp0JQ89j1RTFyvsS_annNqXGOtOp9JjC9FGxoPI8zFfji649B8hcVMpMQrHuoVGoHU9ion0UockNBxzUOG-b6iiiML7yC-LYotrpr6OWd1LZsYE_UUVv-SdqV_Da967j4zKQ36cuPPTgJaf4vjlzmykp3UJ8AvO6UxwrNSxe9kMmufvDgu0HJ1uw"/>
+</div>
+<div class="flex flex-col gap-2">
+<div class="flex items-baseline">
+<h2 class="font-headline-md text-headline-md">黑松露野菇燉飯</h2>
+<span class="dotted-leader"></span>
+<span class="font-body-lg text-body-lg font-bold">NT$ 520</span>
+</div>
+<p class="font-body-md text-body-md text-secondary leading-relaxed">
+                        選用義大利頂級 Carnaroli 米，吸飽濃郁野菇高湯。現刨夏季黑松露，香氣撲鼻，每一口都是深沉的森林氣息。
+                    </p>
+</div>
+</article>
+<article class="md:col-span-5 flex flex-col gap-6">
+<div class="overflow-hidden aspect-square bg-surface-container">
+<img alt="Aged Ribeye" class="w-full h-full object-cover hover:scale-105 transition-transform duration-700" data-alt="perfectly medium-rare sliced dry-aged ribeye steak on a rustic wooden board with sea salt and rosemary, dramatic warm side lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDsU1JQI1ilfCqhPhnzUoj8AXthihIpT_kVQ_lnhEB7zh8vXiQbF359-iTASs-B9mfR9Cpu6AKixgTyyXA3Iscn7FPxRv22xbafMN2FRohUlC8Z2lBnLjyP3uf2jqkint03NYOxdDqa1Fssbxl69qSFidCx4_RXdpiwmWS3Khwgos1fO75tK3ZhG6-z9POHi7kJwSM515cyMkNRpa1VVWIKbeOyNWYTR-v08ybq-ddzqKhCffWKKvh80feeOvW3hVp_Rpifqqb4Ng"/>
+</div>
+<div class="flex flex-col gap-2">
+<div class="flex items-baseline">
+<h2 class="font-headline-md text-headline-md">熟成肋眼牛排</h2>
+<span class="dotted-leader"></span>
+<span class="font-body-lg text-body-lg font-bold">NT$ 1,480</span>
+</div>
+<p class="font-body-md text-body-md text-secondary leading-relaxed">
+                        28天乾式熟成美國肋眼，炭火直烤至五分熟。豐厚的油花與濃縮的肉香，配上馬爾頓海鹽，展現原始純粹的美味。
+                    </p>
+</div>
+</article>
+<article class="md:col-span-7 flex flex-col gap-6">
+<div class="overflow-hidden aspect-[16/9] bg-surface-container">
+<img alt="Signature Dessert" class="w-full h-full object-cover hover:scale-105 transition-transform duration-700" data-alt="delicate layered chocolate entremet dessert with gold leaf and edible flowers on a minimalist marble plate" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDviLON2axNzzatwM4lIPcrYN_2ay3cxB-lbQ97cUHnlM8bacd_gbdDJJAltDLpryASJ2RdNangHzO4UrrsoPTnjSgWBo4aIURdAg8rXXRQLYDubj0JQZ8Kcej4ZUqvo9ufUgPsanuvEo-3rtYWnl_mZNrusrCQIJL6bOP2fboZG5XlMp3_ZmX9LnvVVGDZTYKD9jOohUyxR-YC1ZdcSDaisBkltSgaIcmmmRwWuNEWOPtERkNMrWGIUIjxQQu-VQC6rAJpvWZDYA"/>
+</div>
+<div class="flex flex-col gap-2">
+<div class="flex items-baseline">
+<h2 class="font-headline-lg text-headline-lg">橙香巧克力慕斯</h2>
+<span class="dotted-leader"></span>
+<span class="font-headline-md text-headline-md">NT$ 320</span>
+</div>
+<p class="font-body-md text-body-md text-secondary leading-relaxed max-w-lg">
+                        70% 苦甜巧克力與新鮮柳橙風味的完美揉合。口感綿密滑順，點綴金箔與糖漬橙皮，為您的饗宴劃下優雅句點。
+                    </p>
+</div>
+</article>
+</div>
+<section class="mt-section-padding py-16 border-y border-outline-variant text-center">
+<h3 class="font-headline-md text-headline-md mb-8">搭配餐酒服務</h3>
+<div class="flex flex-wrap justify-center gap-12">
+<div class="flex flex-col items-center">
+<span class="material-symbols-outlined text-4xl mb-2 text-tertiary-container">wine_bar</span>
+<span class="font-label-caps text-label-caps">SOMMELIER SELECTION</span>
+</div>
+<div class="flex flex-col items-center">
+<span class="material-symbols-outlined text-4xl mb-2 text-tertiary-container">restaurant</span>
+<span class="font-label-caps text-label-caps">TASTING MENU</span>
+</div>
+<div class="flex flex-col items-center">
+<span class="material-symbols-outlined text-4xl mb-2 text-tertiary-container">local_library</span>
+<span class="font-label-caps text-label-caps">STORY TELLING</span>
+</div>
+</div>
+</section>
+</main>
+<footer class="bg-[#F9F7F2] dark:bg-[#1A1A1A] border-t border-[#2D2D2D]/10 dark:border-[#EAE7E0]/10">
+<div class="max-w-[1200px] mx-auto px-8 py-16 grid grid-cols-1 md:grid-cols-2 gap-8 items-start font-serif text-sm tracking-tight leading-relaxed">
+<div>
+<h2 class="text-xl font-serif text-[#2D2D2D] dark:text-[#EAE7E0] mb-6">藝食餐館</h2>
+<div class="flex flex-col gap-4 text-[#2D2D2D]/70 dark:text-[#EAE7E0]/70">
+<a class="hover:text-[#2D2D2D] dark:hover:text-[#EAE7E0] underline underline-offset-4 transition-all" href="#">台北市信義區松仁路100號</a>
+<a class="hover:text-[#2D2D2D] dark:hover:text-[#EAE7E0] underline underline-offset-4 transition-all" href="tel:02-2345-6789">02-2345-6789</a>
+<a class="hover:text-[#2D2D2D] dark:hover:text-[#EAE7E0] underline underline-offset-4 transition-all" href="mailto:contact@bistro-artisan.tw">contact@bistro-artisan.tw</a>
+<p>營業時間：週二至週日 11:30 - 22:00</p>
+</div>
+</div>
+<div class="md:text-right self-end">
+<p class="text-[#2D2D2D]/70 dark:text-[#EAE7E0]/70">© 2024 藝食餐館. 版權所有.</p>
+<div class="mt-4 flex md:justify-end gap-6 text-[#2D2D2D]/60">
+<span class="material-symbols-outlined cursor-pointer hover:text-primary transition-colors">social_leaderboard</span>
+<span class="material-symbols-outlined cursor-pointer hover:text-primary transition-colors">star</span>
+</div>
+</div>
+</div>
+</footer>
+</body></html>
